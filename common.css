@@ -11,8 +11,7 @@
     }
 
     .profile-flex{
-        flex-direction: column;
-        gap: 15px;
+        gap: 12px;
     }
 }
 body{
