@@ -1,0 +1,31 @@
+@charset "UTF-8";
+.overview img{
+    display: block;
+    max-width: 640px;
+    width: 100%;
+    margin: 20px auto 0;
+}
+
+.detail h3{
+    padding-top: 20px;
+}
+
+.detail h3:first-child{
+    padding-top: 0;
+}
+
+.detail iframe{
+    display: block;
+    max-width: 100%;
+    margin: 10px auto;
+}
+
+.img-margin{
+    margin-bottom: 50px;
+    padding: 20px;
+}
+
+.Ingenuity h3{
+    padding-top: 30px;
+    padding-bottom: 5px;
+}

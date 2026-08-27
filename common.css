@@ -1,0 +1,259 @@
+@charset "UTF-8";
+@import url('https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@500;700&display=swap');
+body{
+    text-align: center;
+    margin: 0;
+    font-family: "メイリオ", "Zen Kaku Gothic New", sans-serif;
+    color: #2b2b2b;
+    background-color: #f6f7fb;
+    
+}
+
+h1{
+    font-family: "Shippori Mincho",serif;
+    font-weight: 700;
+    color: #ffffff;
+    letter-spacing: 0.04em;
+    margin-bottom: 0;
+    text-shadow: 0 1px 3px rgba(0,0,0,0.25);
+}
+
+h2{
+    font-family: "Shippori Mincho", serif;
+    font-weight: 700;
+    color: #223a6b;
+    letter-spacing: 0.04em;
+    margin-bottom: 0;
+}
+
+h3{
+    margin-bottom: 0;
+}
+
+p{
+    padding-top: 5px;
+    padding-bottom: 0px;
+    margin-top: 10px;
+    margin-bottom: 30px;
+    line-height: 1.9;
+}
+
+.plain-list{
+    list-style: none;
+    display: inline-block;
+    text-align: left;
+    margin: 10px auto 30px;
+    padding: 0;
+    line-height: 1.9;
+}
+
+.plain-list li{
+    padding-left: 1.1em;
+    position: relative;
+}
+
+.plain-list li::before{
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 0.7em;
+    width: 6px;
+    height: 6px;
+    background-color: #f2b705;
+}
+
+hr{
+    width: 1100px;
+    max-width: 90%;
+    height: 1px;
+    border: none;
+    border-top: 1px #cfd3dd solid;
+    margin: 40px auto;
+}
+
+.plain-list li::before{
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 0.7em;
+    width: 6px;
+    height: 6px;
+    background-color: #f2b705;
+}
+
+hr{
+    width: 1100px;
+    max-width: 90%;
+    height: 1px;
+    border: none;
+    border-top: 1px #cfd3dd solid;
+    margin: 40px auto;
+}
+
+.overview,
+.detail,
+.reason,
+.try,
+.Ingenuity,
+.learn,
+.school-info,
+.capture,
+.basic,
+.skills,
+.introduction,
+.goal{
+    max-width: 760px;
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: 20px;
+    padding-right: 20px;
+}
+
+.site-nav{
+    background-color: #ffffff;
+    border-bottom: 1px solid #dfe2ea;
+    box-shadow: 0 2px 8px rgba(34, 58, 107, 0.08);
+    padding: 18px 0;
+    margin: 0;
+}
+
+.site-nav ul{
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    margin: 0;
+    padding: 0;
+}
+
+.site-nav a{
+    position: relative;
+    color: #223a6b;
+    font-weight: bold;
+    letter-spacing: 0.05em;
+    text-decoration: none;
+    padding-bottom: 6px;
+    transition: color 0.2s ease;
+}
+
+.site-nav a::after{
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    height: 2px;
+    background-color: #f2b705;
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 0.25s ease;
+}
+
+.site-nav a:hover{
+    color: #f2b705;
+}
+
+.site-nav a:hover::after,
+.site-nav a.is-active::after{
+    transform: scaleX(1);
+}
+
+.site-nav a.is-active{
+    color: #f2b705;
+}
+
+.top{
+    color: #ffffff;
+    text-align: center;
+    padding: 90px 20px 60px;
+    margin: 0;
+    background-image: linear-gradient(135deg, #162a52 0%, #2c4a85 55%, #223a6b 100%);
+    width: 100%;
+}
+
+.viewfinder{
+    position: relative;
+    display: inline-block;
+    padding: 14px;
+}
+
+.viewfinder::before,
+.viewfinder::after{
+    content: '';
+    position: absolute;
+    width: 26px;
+    height: 26px;
+    border-color: #f2b705;
+    border-style: solid;
+    border-width: 0;
+}
+
+.viewfinder::before{
+    top: 0;
+    left: 0;
+    border-top-width: 3px;
+    border-left-width: 3px;
+}
+
+.viewfinder::after{
+    bottom: 0;
+    right: 0;
+    border-bottom-width: 3px;
+    border-right-width: 3px;
+}
+
+figure{
+    margin: 0 0 30px;
+}
+
+figure img{
+    display: block;
+    max-width: 100%;
+    margin: 0 auto;
+}
+
+figcaption{
+    margin-top: 10px;
+    font-size: 0.9em;
+    color: #555555;
+}
+
+a:focus-visible{
+    outline: 2px solid #223a6b;
+    outline-offset: 3px;
+}
+
+.profile-flex{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    text-align: left;
+}
+
+.profile-photo{
+    flex-shrink: 0;
+    border-radius: 50%;
+    background-color: #eef0f6;
+    display: flex;
+    align-items: center;
+    color: #999999;
+    font-size: 0.85em;
+    align-self: flex-start;
+}
+
+.back-button{
+    display: inline-block;
+    margin: 40px auto;
+    padding: 10px 30px;
+    background-color: #223a6b;
+    color: #ffffff;
+    text-decoration: none;
+    border-radius: 5px;
+    font-family: "メイリオ";
+}
+
+.back-button-wrap{
+    text-align: center;
+}

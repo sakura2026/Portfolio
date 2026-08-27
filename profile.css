@@ -1,0 +1,45 @@
+@charset "UTF-8";
+
+.basic{
+    text-align: center;
+}
+
+.skills{
+    text-align: center;
+    padding-bottom: 5px;
+}
+
+.skill-list{
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 10px;
+    padding: 0;
+}
+
+.skill-list li{
+    display: inline-block;
+    padding: 6px 16px;
+    border: 1px solid #223a6b;
+    color: #223a6b;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.skill-list li:hover{
+    background-color: #f2b705;
+    border-color: #f2b705;
+    color: #223a6b;
+}
+
+.introduction{
+    text-align: center;
+    padding: 5px;
+}
+
+.goal{
+    text-align: center;
+    padding: 5px;
+    margin-bottom: 100px;
+}
