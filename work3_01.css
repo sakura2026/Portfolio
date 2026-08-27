@@ -2,6 +2,10 @@
 @media (max-width: 600px){
     .overview img{
         margin-top: 15px;
+        max-width: none;
+        width: calc(100% + 40px);
+        margin-left: -20px;
+        margin-right: -20px;
     }
 
     .img-margin{
