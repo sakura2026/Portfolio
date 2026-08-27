@@ -246,7 +246,6 @@ a:focus-visible{
 .profile-photo{
     flex-shrink: 0;
     border-radius: 50%;
-    background-color: #eef0f6;
     display: flex;
     align-items: center;
     color: #999999;
