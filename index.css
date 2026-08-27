@@ -1,4 +1,15 @@
 @charset "UTF-8";
+@media (max-width: 600px){
+    .profile-photo img{
+        width: 120px;
+        height: 120px;
+        object-fit: cover;
+    }
+
+    .work-gallery{
+        grid-template-columns: 1fr;
+    }
+}
 
 .school-info{
     text-align: center;

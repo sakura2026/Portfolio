@@ -1,4 +1,14 @@
 @charset "UTF-8";
+@media (max-width: 600px){
+    .skill-list{
+        gap: 6px;
+    }
+
+    .skill-list li{
+        padding: 5px 12px;
+        font-size: 0.9em;
+    }
+}
 
 .basic{
     text-align: center;

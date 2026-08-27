@@ -1,4 +1,15 @@
 @charset "UTF-8";
+@media (max-width: 600px){
+    .overview img{
+        margin-top: 15px;
+    }
+
+    .img-margin{
+        padding: 10px;
+        margin-bottom: 30px;
+    }
+}
+
 .overview img{
     display: block;
     max-width: 640px;
