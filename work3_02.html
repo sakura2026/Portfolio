@@ -3,11 +3,21 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Go!Go!RoadMaker</title>
+    <title>
+        Go!Go!RoadMaker
+    </title>
     <link rel="stylesheet" href="common.css">
     <link rel="stylesheet" href="work3_01.css">
 </head>
 <body>
+
+    <nav class="site-nav">
+        <ul>
+            <li><a href="index.html">トップ</a></li>
+            <li><a href="profile.html">自己紹介</a></li>
+        </ul>
+
+    </nav>
     <div class="top">
         <h1>
             Go!Go!RoadMaker
@@ -24,101 +34,149 @@
             また、各ステージは難易度を段階的に調整しており、プレイヤーが徐々に操作技術や判断力を身に着けられるように構成しています。<br>
             これにより、自然とプレイの上達を実感でき最後まで楽しみながら挑戦できる設定となっています。
         </p>
+
         <img src="GP2work2_01_01_1.png" alt="タイトル画面とゲームメイン画面">
     </div>
-    
+
     <div class="detail">
-        <h3>ゲームジャンル</h3>
-        <p>パズルゲーム</p>
-        <h3>開発環境・使用言語</h3>
+        <h3>
+            ゲームジャンル
+        </h3>
+
         <p>
-            VisualStudio 2022 <br>
-            Dxlib
+            パズルゲーム
         </p>
-        <h3>制作期間</h3>
-        <p>5ヶ月</p>
-        <h3>制作人数</h3>
-        <p>4人</p>
-        <h3>担当場所</h3>
+
+        <h3>
+            開発環境・使用言語
+        </h3>
+
+        <ul class="plain-list">
+            <li>Visual Studio 2022</li>
+            <li>Dxlib</li>
+        </ul>
+
+        <h3>
+            制作期間
+        </h3>
+
         <p>
-            可変長フレーム管理<br>
-            パッド等の入力管理<br>
-            カーソルの動きや描画<br>
-            ゲームのアイコンの設定<br>
-            車のゲームオーバー(一部)<br>
-            bgm.se(一部)
+            5ヶ月
         </p>
-        <h3>動画URL</h3>
-        <iframe src="https://drive.google.com/file/d/13bII7aTECS8K22k7XgzgvUGHfPX3oeCV/preview" width="640" height="480" allow="autoplay"></iframe><br>
+
+        <h3>
+            制作人数
+        </h3>
+
         <p>
-            <a href="https://drive.google.com/file/d/13bII7aTECS8K22k7XgzgvUGHfPX3oeCV/preview" target="_blank">動画のリンク</a>
+            4人
+        </p>
+
+        <h3>
+            担当場所
+        </h3>
+
+        <ul class="plain-list">
+            <li>可変長フレーム管理</li>
+            <li>パッド等の入力管理</li>
+            <li>カーソルの動きや描画</li>
+            <li>ゲームのアイコンの設定</li>
+            <li>車のゲームオーバー(一部)</li>
+            <li>bgm・se(一部)</li>
+        </ul>
+
+        <h3>
+            動画URL
+        </h3>
+        <iframe src="https://drive.google.com/file/d/13bII7aTECS8K22k7XgzgvUGHfPX3oeCV/preview" width="640" height="480" allow="autoplay"></iframe>
+        <p>
+            <a href="https://drive.google.com/file/d/13bII7aTECS8K22k7XgzgvUGHfPX3oeCV/preview" target="_blank" rel="noopener noreferrer">動画のリンク</a>
         </p>
     </div>
 
     <hr>
-
     <div class="reason">
-        <h2>制作背景</h2>
+        <h2>
+            制作背景
+        </h2>
+
         <p>
-            チーム名が「4U」に決まった際、同音の “for you” から「誰かをサポートする」という発想を得て、
-           <br>このゲームを企画しました。また、プログラミングを学び始めて1年が経過した今の自分たちの実力を試す良い機会と捉え、「期日までに必ず完成させる」
-           <br>という目標を立て、チーム制作に挑戦しました。
+            チーム名が「4U」に決まった際、同音の "for you" から「誰かをサポートする」という発想を得て、
+            このゲームを企画しました。また、プログラミングを学び始めて1年が経過した今の自分たちの実力を試す良い機会と捉え、「期日までに必ず完成させる」
+            という目標を立て、チーム制作に挑戦しました。
         </p>
     </div>
 
     <hr>
 
     <div class="try">
-        <h2>挑戦したこと</h2>
+        <h2>
+            挑戦したこと
+        </h2>
+
         <p>
-            制作背景でも書いたように、プログラミング学習から1年が経過した現在の力を試す機会と捉え、<br>
-           自分たちの理解度やスキルの定着度を確認しました。
+            制作背景でも書いたように、プログラミング学習から1年が経過した現在の力を試す機会と捉え、
+            自分たちの理解度やスキルの定着度を確認しました。
         </p>
     </div>
 
     <hr>
 
     <div class="Ingenuity">
-        <h2>工夫したこと</h2>
-        <h3>可変長フレームレート</h3>
+        <h2>
+            工夫したこと
+        </h2>
+        <h3>
+            可変長フレームレート
+        </h3>
         <p>
-            今までは機種によってのフレームレートが変わるようなフレームレート管理をしていましたが、<br>
-            今回は機種依存しにくいフレーム管理を初めて制作しました。<br>
-            Δtを使うことによってFPSに依存しない安定した動きが得られるようになって、<br>
-            60FPSでも30FPSでも1秒で同じ距離を進むようにできました。<br>
+            今までは機種によってのフレームレートが変わるようなフレームレート管理をしていましたが、
+            今回は機種依存しにくいフレーム管理を初めて制作しました。
+            Δtを使うことによってFPSに依存しない安定した動きが得られるようになって、
+            60FPSでも30FPSでも1秒で同じ距離を進むようにできました。
             2枚目の写真の様に完璧に60FPSではないものの、ほぼ60FPSくらいにできるように実現できました。
         </p>
         <div class="img-margin">
-            <img src="GP2work2_01_02_01.png" alt="ソースコード">
-            <img src="Resource.png" alt="ソースコード・ゲーム画面">
+            <figure>
+                <img src="GP2work2_01_02_01.png" alt="ソースコード">
+            </figure>
+            <figure>
+                <img src="Resource.png" alt="ソースコード・ゲーム画面">
+            </figure>
         </div>
-        <h3>アイコンの設定</h3>
+        <h3>
+            アイコンの設定
+        </h3>
         <p>
-            意外と細かいところですが、自分的にはゲームの顔と思ってるゲームアイコンを設定するところをこだわりました。<br>
-            一目みただけでどんなゲームかを思い出せるようなアイコンを設定しました。<br>
-            アイコンの設定は意外と簡単で、アイコンに設定したい画像を「.ico」という拡張子に変えて、大きさを64×64くらいにして、<br>
+            意外と細かいところですが、自分的にはゲームの顔と思ってるゲームアイコンを設定するところをこだわりました。
+            一目みただけでどんなゲームかを思い出せるようなアイコンを設定しました。
+            アイコンの設定は意外と簡単で、アイコンに設定したい画像を「.ico」という拡張子に変えて、大きさを64×64くらいにして、
             リソースファイルからIDを設定するとすぐに適用できました。
         </p>
-        <img src="SourceCode.png" alt="ソースコード">
-        <img src="GP2work2_01_02_2.png" alt="ソースコード・ゲーム画面">
+        <figure>
+            <img src="SourceCode.png" alt="ソースコード">
+        </figure>
+        <figure>
+            <img src="GP2work2_01_02_2.png" alt="ソースコード・ゲーム画面">
+        </figure>
     </div>
 
     <hr>
 
     <div class="learn">
-        <h2>学んだこと</h2>
+        <h2>
+            学んだこと
+        </h2>
         <p>
-             制作の終盤で授業で「継承」という概念を学び、もしもっと早く知っていれば、同じ処理を繰り返さずに済み、<br>
-            コードをより短く効率的に書けたのではないかと感じた。しかし、これまで学んできた知識だけでも工夫しながら組み立てることで、<br>
-            思った以上に大きなゲームをチームで完成させることができたのは大きな収穫だった。<br>
-            作業量は多く苦労もあったが、その分理解度を確かめられ、仲間と協力して進める大切さも実感できた。<br>
+            制作の終盤で授業で「継承」という概念を学び、もしもっと早く知っていれば、同じ処理を繰り返さずに済み、
+            コードをより短く効率的に書けたのではないかと感じた。しかし、これまで学んできた知識だけでも工夫しながら組み立てることで、
+            思った以上に大きなゲームをチームで完成させることができたのは大きな収穫だった。
+            作業量は多く苦労もあったが、その分理解度を確かめられ、仲間と協力して進める大切さも実感できた。
             今回の経験を通じて、今後さらに新しい技術を学び取り入れることで、より完成度の高い作品を作れるという自信につながった。
         </p>
-
     </div>
 <div class="back-button-wrap">
     <a class="back-button" href="index.html">トップページに戻る</a>
 </div>
-
 </body>
 </html>
